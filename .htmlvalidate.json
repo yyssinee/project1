@@ -1,0 +1,7 @@
+{
+    "rules": {
+        "close-order": "eror",
+        "no-dup-id": "error",
+        "element-permitted-content": "error"
+    }
+}

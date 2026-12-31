@@ -1,6 +1,6 @@
 {
     "rules": {
-        "close-order": "eror",
+        "close-order": "error",
         "no-dup-id": "error",
         "element-permitted-content": "error"
     }
